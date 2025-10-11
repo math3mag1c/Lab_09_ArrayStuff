@@ -17,6 +17,7 @@ public class Task9 {
         for (int i = 0; i < dataPoints.length; i++) {
             dataPoints[i] = rand.nextInt(100) + 1;
         }
+
         System.out.println("The average of dataPoints is " + getAverage(dataPoints));
     }
 }
